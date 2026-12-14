@@ -1,0 +1,12 @@
+{
+  "name": "typing-recorder",
+  "interface": { "displayName": "Typing Recorder" },
+  "plugins": [
+    {
+      "name": "typing-recorder",
+      "source": { "source": "local", "path": "./plugins/typing-recorder" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

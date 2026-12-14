@@ -1,0 +1,14 @@
+{
+  "name": "typing-recorder",
+  "version": "0.1.0",
+  "description": "Records how a person types each prompt in the Codex CLI, paired with the agent's answer (local files, opt-in).",
+  "keywords": ["research", "typing", "data collection"],
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "Typing Recorder",
+    "shortDescription": "Record your typing and Codex's answers",
+    "longDescription": "For each prompt typed in the Codex CLI, saves the timed edits (keys, pauses, deletions, pastes) with the agent's steps and answer. Files stay on this computer. Start Codex with codex-typing to record.",
+    "category": "Productivity",
+    "capabilities": ["Write"]
+  }
+}
